@@ -1,400 +1,206 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080d14">
-  <meta name="description" content="Khawaja Dental Clinic, Azizabad, Karachi. Contact us for dental care enquiries and appointments.">
-  <title>Khawaja Dental Clinic | Premium Dental Care</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khawaja Dental Clinic | Dentist in Gulberg Town, Karachi</title>
+<meta name="description" content="Khawaja Dental Clinic, Azizabad, Gulberg Town, Karachi. Check-ups, scaling, fillings, root canals, braces, whitening, crowns and implants. Call 0316 1621030.">
+<meta name="theme-color" content="#0b4a53">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dentist","name":"Khawaja Dental Clinic","telephone":"+923161621030","address":{"@type":"PostalAddress","streetAddress":"Plot #1489, Block 2, Azizabad Main Rd, FB Area Block 2, Gulberg Town","addressLocality":"Karachi","postalCode":"75950","addressCountry":"PK"},"hasMap":"https://maps.app.goo.gl/zzSvxyBUMfJAt5CX6"}
+</script>
 </head>
-
 <body>
-  <div class="page-glow glow-one"></div>
-  <div class="page-glow glow-two"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="teeth" viewBox="0 0 300 120"><g fill="currentColor" stroke="#9fd3d3" stroke-width="2"><rect x="22" y="24" width="30" height="44" rx="12"/><rect x="58" y="14" width="32" height="56" rx="12"/><rect x="96" y="8" width="34" height="64" rx="13"/><rect x="136" y="8" width="34" height="64" rx="13"/><rect x="174" y="14" width="32" height="56" rx="12"/><rect x="212" y="24" width="30" height="44" rx="12"/></g><path d="M0 100c60-34 240-34 300 0" fill="none" stroke="#f2836b" stroke-width="10" stroke-linecap="round" opacity=".55"/></symbol>
+</defs></svg>
 
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <span>✦ AZIZABAD, KARACHI</span>
-      <a href="tel:03161621030">Call us: 0316 1621030</a>
+<div class="loader" id="loader" aria-hidden="true">
+  <svg viewBox="0 0 120 130" width="96"><path d="M60 10C44-2 12 4 12 36c0 22 10 32 12 52 2 20 6 36 16 36 9 0 9-24 20-24s11 24 20 24c10 0 14-16 16-36 2-20 12-30 12-52C108 4 76-2 60 10z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" class="ld-path"/></svg>
+  <p>Khawaja Dental Clinic</p>
+</div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo"><svg viewBox="0 0 120 130" width="30" height="32" aria-hidden="true"><path d="M60 10C44-2 12 4 12 36c0 22 10 32 12 52 2 20 6 36 16 36 9 0 9-24 20-24s11 24 20 24c10 0 14-16 16-36 2-20 12-30 12-52C108 4 76-2 60 10z" fill="#fff"/></svg><span>Khawaja <small>Dental Clinic</small></span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#services">Treatments</a>
+    <a href="#why">Why us</a>
+    <a href="#smile">Whitening</a>
+    <a href="#visit">Your visit</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Find us</a>
+    <a href="#book" class="btn btn-sm magnet">Book now</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <canvas id="bubbles" aria-hidden="true"></canvas>
+  <div class="hero-text">
+    <p class="chip">Azizabad, Gulberg Town, Karachi</p>
+    <h1><span class="line"><span>Healthy teeth.</span></span><span class="line"><span>Calm, careful dentistry.</span></span></h1>
+    <p class="lead">Khawaja Dental Clinic looks after the whole family, from a first check-up to braces, root canals and implants. We explain every step before we start.</p>
+    <div class="actions">
+      <a href="#book" class="btn magnet">Book an appointment</a>
+      <a href="tel:03161621030" class="btn btn-ghost magnet">Call 0316 1621030</a>
+    </div>
+    <ul class="hero-points"><li>Children welcome</li><li>Cost explained upfront</li><li>Sterilised instruments</li></ul>
+  </div>
+  <div class="hero-art" id="heroArt">
+    <div class="ring r1"></div><div class="ring r2"></div>
+    <svg viewBox="0 0 320 360" role="img" aria-label="Illustration of a clean tooth" id="tooth">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#cfeaea"/></linearGradient></defs>
+      <ellipse cx="160" cy="338" rx="90" ry="12" fill="#06323a" opacity=".3" class="shadow"/>
+      <g class="tooth-body">
+        <path d="M160 40c-30-26-100-20-108 50-6 52 22 76 28 128 5 46 12 90 40 90 24 0 22-60 40-60s16 60 40 60c28 0 35-44 40-90 6-52 34-76 28-128-8-70-78-76-108-50z" fill="url(#g)" stroke="#9fd3d3" stroke-width="3"/>
+        <path d="M90 90c10-18 34-22 50-12" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none"/>
+      </g>
+      <g class="spark s1"><path d="M270 70l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#fff"/></g>
+      <g class="spark s2"><path d="M44 150l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#fff"/></g>
+      <g class="spark s3"><path d="M250 210l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#fff"/></g>
+    </svg>
+    <div class="badge b1">Gentle care</div><div class="badge b2">Clear pricing</div>
+  </div>
+  <a href="#services" class="scroll-cue" aria-label="Scroll down"><i></i></a>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Check-ups</span><span>Scaling</span><span>Fillings</span><span>Root canals</span><span>Braces</span><span>Whitening</span><span>Crowns</span><span>Bridges</span><span>Implants</span><span>Child dentistry</span>
+  <span>Check-ups</span><span>Scaling</span><span>Fillings</span><span>Root canals</span><span>Braces</span><span>Whitening</span><span>Crowns</span><span>Bridges</span><span>Implants</span><span>Child dentistry</span>
+</div></div>
+
+<section class="section" id="services">
+  <h2 class="reveal">Treatments for every age</h2>
+  <p class="sub reveal">Tell us what is bothering you and we will explain the options in plain language before we begin.</p>
+  <div class="grid">
+    <article class="card tilt reveal"><svg viewBox="0 0 48 48"><circle cx="21" cy="21" r="11" fill="none" stroke="currentColor" stroke-width="3"/><path d="M29 29l12 12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><h3>Check-ups and X-rays</h3><p>A careful look at teeth, gums and bite so problems are caught early.</p><ul><li>Full mouth examination</li><li>Digital X-rays when needed</li><li>Clear advice on next steps</li></ul></article>
+    <article class="card tilt reveal"><svg viewBox="0 0 48 48"><path d="M8 30c8 8 24 8 32 0M12 20l4 4M24 16v6M36 20l-4 4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><h3>Scaling and polishing</h3><p>Removes plaque and tartar that brushing cannot reach.</p><ul><li>Healthier gums</li><li>Fresher breath</li><li>Stain removal</li></ul></article>
+    <article class="card tilt reveal"><svg viewBox="0 0 48 48"><path d="M24 6c-6-4-16-2-16 8 0 8 4 12 5 20 1 6 4 8 6 4l5-10 5 10c2 4 5 2 6-4 1-8 5-12 5-20 0-10-10-12-16-8z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg><h3>Fillings and root canals</h3><p>Treatment that saves a decayed or infected tooth and stops the pain.</p><ul><li>Tooth-coloured fillings</li><li>Root canal treatment</li><li>Pain relief for toothache</li></ul></article>
+    <article class="card tilt reveal"><svg viewBox="0 0 48 48"><rect x="6" y="18" width="36" height="12" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 18v12M24 18v12M32 18v12" stroke="currentColor" stroke-width="3"/></svg><h3>Braces and aligners</h3><p>Straighter teeth and a better bite, planned step by step.</p><ul><li>For teens and adults</li><li>Regular progress reviews</li><li>Retainer advice</li></ul></article>
+    <article class="card tilt reveal"><svg viewBox="0 0 48 48"><path d="M24 6l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M36 32l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="currentColor"/></svg><h3>Teeth whitening</h3><p>A brighter smile through a safe, supervised session.</p><ul><li>Checked by the dentist first</li><li>Aftercare guidance</li><li>Long-lasting tips</li></ul></article>
+    <article class="card tilt reveal"><svg viewBox="0 0 48 48"><path d="M14 8h20c2 10-2 16-4 22l-2 10h-8l-2-10c-2-6-6-12-4-22z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg><h3>Crowns, bridges, implants</h3><p>Replace missing or broken teeth so you can chew and smile with confidence.</p><ul><li>Options explained with costs</li><li>Natural-looking results</li><li>Follow-up care</li></ul></article>
+    <article class="card tilt reveal"><svg viewBox="0 0 48 48"><circle cx="24" cy="18" r="9" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 42c2-10 8-13 14-13s12 3 14 13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><h3>Children's dentistry</h3><p>Friendly, patient care that helps kids feel at ease in the chair.</p><ul><li>Check-ups and cleaning</li><li>Cavity prevention</li><li>Brushing lessons</li></ul></article>
+    <article class="card tilt reveal"><svg viewBox="0 0 48 48"><path d="M24 6l14 6v12c0 9-6 15-14 18C16 39 10 33 10 24V12z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M18 24l5 5 8-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><h3>Gum care</h3><p>Treatment for bleeding, swollen or receding gums.</p><ul><li>Gum health check</li><li>Deep cleaning</li><li>Home care plan</li></ul></article>
+  </div>
+</section>
+
+<section class="section tint" id="why">
+  <div class="split">
+    <div>
+      <h2 class="reveal">Dentistry that explains first and treats second</h2>
+      <p class="reveal">Many people put off the dentist because they fear pain or surprise bills. We try to remove both worries.</p>
+      <ul class="ticks reveal">
+        <li>We explain the problem and the options before any treatment starts.</li>
+        <li>Clean, sterilised instruments for every patient.</li>
+        <li>Children and nervous adults are welcome. Ask us to go slowly.</li>
+        <li>You are told the cost before treatment, so there are no surprises.</li>
+      </ul>
+    </div>
+    <div class="care reveal">
+      <h3>Everyday care at home</h3>
+      <div class="tip"><b>Brush twice a day</b><span>Two minutes each time with a fluoride toothpaste.</span></div>
+      <div class="tip"><b>Clean between teeth</b><span>Floss or use interdental brushes once a day.</span></div>
+      <div class="tip"><b>Go easy on sugar</b><span>Sweet drinks and snacks between meals feed decay.</span></div>
+      <div class="tip"><b>Visit regularly</b><span>A check-up about every six months catches problems early.</span></div>
     </div>
   </div>
+</section>
 
-  <header class="header" id="header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="Khawaja Dental Clinic home">
-        <span class="brand-mark">K</span>
-        <span class="brand-name">KHAWAJA <small>DENTAL CLINIC</small></span>
-      </a>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="nav" id="nav">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#services" class="nav-link">Services</a>
-        <a href="#gallery" class="nav-link">Gallery</a>
-        <a href="#contact" class="nav-link">Contact</a>
-        <a href="#appointment" class="nav-cta">Book a Visit <span>↗</span></a>
-      </nav>
+<section class="section" id="smile">
+  <div class="split">
+    <div>
+      <h2 class="reveal">See what a brighter smile can look like</h2>
+      <p class="reveal">Drag the handle to compare. This is an illustration to show the idea, and real results vary from person to person. Your dentist will tell you what is realistic for you.</p>
+      <a href="#book" class="btn magnet reveal" style="margin-top:22px">Ask about whitening</a>
     </div>
-  </header>
-
-  <main>
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="hero-grid container">
-        <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR SMILE. OUR PRIORITY.</div>
-          <h1>Confidence begins with a <span>beautiful smile.</span></h1>
-          <p class="hero-description">
-            Discover a welcoming dental care experience focused on your comfort,
-            confidence and smile. Get in touch with Khawaja Dental Clinic.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="#appointment" class="button button-primary">Request an Appointment <span>↗</span></a>
-            <a href="#services" class="button button-secondary">Explore Services <span>→</span></a>
-          </div>
-
-          <div class="hero-location">
-            <span class="location-icon">⌖</span>
-            <div>
-              <strong>Find us in Azizabad</strong>
-              <small>Federal B Area, Karachi, Pakistan</small>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-art reveal">
-          <div class="hero-image-wrap">
-            <img
-              src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1200&q=90"
-              alt="Modern dental care setting"
-              class="hero-image">
-            <div class="image-shade"></div>
-          </div>
-
-          <div class="hero-image-caption">
-            <span class="caption-symbol">✦</span>
-            <div><strong>Care that feels different</strong><small>A welcoming dental experience</small></div>
-          </div>
-
-          <div class="hero-orbit orbit-one"></div>
-          <div class="hero-orbit orbit-two"></div>
-          <div class="hero-stamp">SMILE<br>WITH<br>CONFIDENCE</div>
-        </div>
-      </div>
-
-      <div class="hero-bottom">
-        <div class="container hero-bottom-inner">
-          <span>01 / 05</span>
-          <span class="hero-bottom-line"></span>
-          <span>KH​​AWAJA DENTAL CLINIC</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- INTRO -->
-    <section class="intro-bar">
-      <div class="container intro-items">
-        <div><span>✦</span> Patient-focused approach</div>
-        <div><span>✦</span> Convenient Karachi location</div>
-        <div><span>✦</span> Direct appointment enquiries</div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section about-section" id="about">
-      <div class="container about-grid">
-        <div class="about-visual reveal">
-          <div class="about-photo photo-main">
-            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=90" alt="Contemporary dental clinic interior">
-          </div>
-          <div class="about-photo photo-small">
-            <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=700&q=85" alt="Dental care equipment">
-          </div>
-          <div class="photo-index">KDC <span>—</span> 01</div>
-        </div>
-
-        <div class="about-copy reveal">
-          <div class="section-kicker">ABOUT THE CLINIC</div>
-          <h2>A thoughtful approach to <span>dental care.</span></h2>
-          <p>
-            Khawaja Dental Clinic welcomes patients looking for information
-            about dental care and appointments. Our goal is to make it easy
-            for you to contact the clinic and discuss your needs.
-          </p>
-          <p>
-            Reach out to ask about available services, appointment timings
-            and the next steps for your visit.
-          </p>
-
-          <div class="about-list">
-            <div><span>✓</span> Easy appointment enquiries</div>
-            <div><span>✓</span> Convenient Azizabad location</div>
-            <div><span>✓</span> Direct clinic contact</div>
-          </div>
-
-          <a href="#contact" class="underlined-link">DISCOVER MORE <span>↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section class="section services-section" id="services">
-      <div class="container">
-        <div class="section-top reveal">
-          <div>
-            <div class="section-kicker">OUR SERVICES</div>
-            <h2>Explore dental <span>care options.</span></h2>
-          </div>
-          <p>Contact the clinic to confirm available treatments and services.</p>
-        </div>
-
-        <div class="services-grid">
-          <article class="service-card reveal">
-            <div class="service-top"><span class="service-icon">✧</span><span class="service-no">01</span></div>
-            <h3>Dental Check-up</h3>
-            <p>Ask about a dental examination and discuss your oral care concerns.</p>
-            <a href="#appointment">MAKE AN ENQUIRY <span>↗</span></a>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-top"><span class="service-icon">◇</span><span class="service-no">02</span></div>
-            <h3>Teeth Cleaning</h3>
-            <p>Contact the clinic to ask about professional teeth cleaning.</p>
-            <a href="#appointment">MAKE AN ENQUIRY <span>↗</span></a>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-top"><span class="service-icon">✦</span><span class="service-no">03</span></div>
-            <h3>Smile Care</h3>
-            <p>Discuss your smile-related concerns and available care options.</p>
-            <a href="#appointment">MAKE AN ENQUIRY <span>↗</span></a>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-top"><span class="service-icon">⌁</span><span class="service-no">04</span></div>
-            <h3>Preventive Care</h3>
-            <p>Ask about ways to maintain good oral hygiene and dental health.</p>
-            <a href="#appointment">MAKE AN ENQUIRY <span>↗</span></a>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-top"><span class="service-icon">＋</span><span class="service-no">05</span></div>
-            <h3>Tooth Pain Enquiry</h3>
-            <p>Contact the clinic to ask about an appointment for tooth discomfort.</p>
-            <a href="#appointment">MAKE AN ENQUIRY <span>↗</span></a>
-          </article>
-
-          <article class="service-card service-card-feature reveal">
-            <div class="service-top"><span class="service-icon">↗</span><span class="service-no">06</span></div>
-            <h3>Talk to our clinic</h3>
-            <p>Ask the clinic directly about services, timings and appointments.</p>
-            <a href="tel:03161621030">CALL 0316 1621030 <span>↗</span></a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- BANNER -->
-    <section class="statement-section">
-      <div class="statement-pattern"></div>
-      <div class="container statement-content reveal">
-        <div class="section-kicker">A REASON TO SMILE</div>
-        <h2>Your smile deserves<br><span>thoughtful care.</span></h2>
-        <a href="#appointment" class="button button-light">Get in Touch <span>↗</span></a>
-      </div>
-    </section>
-
-    <!-- GALLERY -->
-    <section class="section gallery-section" id="gallery">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div class="section-kicker">VISUAL EXPERIENCE</div>
-          <h2>A closer look at <span>dental care.</span></h2>
-          <p>Illustrative stock photography, not verified photographs of this clinic.</p>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="gallery-item gallery-tall reveal">
-            <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1100&q=90" alt="Dental care environment">
-            <figcaption><span>01</span> Dental Care</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=90" alt="Modern clinic interior">
-            <figcaption><span>02</span> Clinic Interior</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&q=90" alt="Dental instruments">
-            <figcaption><span>03</span> Dental Equipment</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- APPOINTMENT -->
-    <section class="section appointment-section" id="appointment">
-      <div class="container appointment-grid">
-        <div class="appointment-copy reveal">
-          <div class="section-kicker">START A CONVERSATION</div>
-          <h2>Let's talk about<br><span>your dental care.</span></h2>
-          <p>Send an enquiry through WhatsApp. The clinic can reply to confirm availability and appointment details.</p>
-
-          <div class="appointment-contact">
-            <span class="contact-symbol">☎</span>
-            <div><small>CALL THE CLINIC</small><a href="tel:03161621030">0316 1621030</a></div>
-          </div>
-          <div class="appointment-contact">
-            <span class="contact-symbol">⌖</span>
-            <div><small>VISIT US</small><strong>Azizabad, Karachi, Pakistan</strong></div>
-          </div>
-        </div>
-
-        <form class="appointment-form reveal" id="appointmentForm">
-          <div class="form-heading">
-            <span>APPOINTMENT ENQUIRY</span>
-            <h3>How can we help?</h3>
-            <p>Complete the form to continue on WhatsApp.</p>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="patientName">Full Name *</label>
-              <input id="patientName" type="text" placeholder="Your name" required maxlength="70">
-            </div>
-            <div class="form-group">
-              <label for="patientPhone">Phone Number *</label>
-              <input id="patientPhone" type="tel" placeholder="Your phone number" required maxlength="25">
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="serviceSelect">What do you need? *</label>
-            <select id="serviceSelect" required>
-              <option value="">Choose an enquiry</option>
-              <option>Dental Check-up</option>
-              <option>Teeth Cleaning</option>
-              <option>Smile Care</option>
-              <option>Preventive Care</option>
-              <option>Tooth Pain Enquiry</option>
-              <option>Other</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="appointmentDate">Preferred Date</label>
-            <input id="appointmentDate" type="date">
-          </div>
-
-          <div class="form-group">
-            <label for="patientMessage">Your Message</label>
-            <textarea id="patientMessage" rows="3" placeholder="Write a message (optional)" maxlength="500"></textarea>
-          </div>
-
-          <button class="button button-primary form-button" type="submit">
-            Send on WhatsApp <span>↗</span>
-          </button>
-          <small class="form-disclaimer">This is an enquiry only. Your appointment is not confirmed until the clinic replies.</small>
-        </form>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section contact-section" id="contact">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div class="section-kicker">FIND US</div>
-          <h2>Visit Khawaja <span>Dental Clinic.</span></h2>
-          <p>Call the clinic or open the map for directions.</p>
-        </div>
-
-        <div class="contact-grid">
-          <div class="contact-info reveal">
-            <div class="contact-card">
-              <span class="contact-symbol">☎</span>
-              <div><small>PHONE</small><a href="tel:03161621030">0316 1621030</a></div>
-            </div>
-
-            <div class="contact-card">
-              <span class="contact-symbol">⌖</span>
-              <div>
-                <small>ADDRESS</small>
-                <p>Plot #1489, Block 2, Azizabad Main Road, FB Area, Gulberg Town, Karachi 75950, Pakistan.</p>
-              </div>
-            </div>
-
-            <div class="contact-card">
-              <span class="contact-symbol">◷</span>
-              <div><small>OPENING HOURS</small><p>Please call to confirm current clinic timings.</p></div>
-            </div>
-
-            <a class="button button-primary directions-button" href="https://maps.app.goo.gl/zzSvxyBUMfJAt5CX6" target="_blank" rel="noopener noreferrer">
-              Open Google Maps <span>↗</span>
-            </a>
-          </div>
-
-          <div class="map-box reveal">
-            <iframe
-              title="Khawaja Dental Clinic map"
-              src="https://maps.google.com/maps?q=Plot%201489%20Block%202%20Azizabad%20Main%20Road%20Karachi%20Pakistan&t=&z=15&ie=UTF8&iwloc=&output=embed"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen>
-            </iframe>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer-main">
-      <div class="footer-about">
-        <a class="brand footer-brand" href="#home">
-          <span class="brand-mark">K</span>
-          <span class="brand-name">KHAWAJA <small>DENTAL CLINIC</small></span>
-        </a>
-        <p>A welcoming place to begin your dental care conversation. Contact us for appointment enquiries.</p>
-      </div>
-
-      <div class="footer-column">
-        <h3>Explore</h3>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#gallery">Gallery</a>
-      </div>
-
-      <div class="footer-column">
-        <h3>Get in Touch</h3>
-        <a href="tel:03161621030">0316 1621030</a>
-        <a href="#contact">Clinic Location</a>
-        <a href="#appointment">Appointment Enquiry</a>
-      </div>
+    <div class="ba reveal" id="ba" style="--pos:50%">
+      <div class="ba-layer after"><svg viewBox="0 0 300 120"><use href="#teeth"/></svg></div>
+      <div class="ba-layer before"><svg viewBox="0 0 300 120"><use href="#teeth"/></svg></div>
+      <span class="tag tl">Before</span><span class="tag tr">After</span>
+      <div class="handle"><i></i></div>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after">
     </div>
+  </div>
+</section>
 
-    <div class="footer-bottom">
-      <div class="container footer-bottom-inner">
-        <p>© <span id="currentYear"></span> Khawaja Dental Clinic. All rights reserved.</p>
-        <a href="#home">BACK TO TOP ↑</a>
-      </div>
+<section class="section dark" id="visit">
+  <h2 class="reveal">What happens at your first visit</h2>
+  <ol class="steps">
+    <li class="reveal"><b>Book</b><span>Call, message on WhatsApp or use the form below.</span></li>
+    <li class="reveal"><b>Check-up</b><span>The dentist examines your teeth and listens to your concerns.</span></li>
+    <li class="reveal"><b>Plan</b><span>You get a clear treatment plan with the cost.</span></li>
+    <li class="reveal"><b>Treatment</b><span>Comfortable care, done at a pace that suits you.</span></li>
+    <li class="reveal"><b>Follow-up</b><span>Advice for home care and a date for your next review.</span></li>
+  </ol>
+</section>
+
+<section class="section" id="faq">
+  <h2 class="reveal">Questions people ask us</h2>
+  <div class="faq reveal">
+    <details><summary>Will treatment hurt?</summary><p>We use local anaesthesia where needed so that treatment is as comfortable as possible. Tell us if you feel anything and we will stop and adjust.</p></details>
+    <details><summary>How often should I get a check-up?</summary><p>Most people benefit from a check-up about every six months. Your dentist may suggest a different gap based on your teeth and gums.</p></details>
+    <details><summary>Do you treat children?</summary><p>Yes. Children are welcome for check-ups, cleaning and cavity prevention. Bring your child early so the clinic feels familiar.</p></details>
+    <details><summary>How will I know the cost?</summary><p>After the examination we explain the treatment plan and the cost before starting, so you can decide with full information.</p></details>
+    <details><summary>Is teeth whitening safe?</summary><p>Whitening is safe when your dentist checks your teeth first and supervises the treatment. Some people feel temporary sensitivity, and we will advise you on aftercare.</p></details>
+    <details><summary>Do I need an appointment?</summary><p>Booking ahead is best so you are not kept waiting. For a toothache, call us and we will do our best to see you quickly.</p></details>
+  </div>
+</section>
+
+<section class="section book" id="book">
+  <div class="split">
+    <div>
+      <h2 class="reveal">Request an appointment</h2>
+      <p class="reveal">Fill in the form and WhatsApp opens with your details ready to send. We will reply to confirm a time.</p>
+      <p class="reveal bigphone">Or call <a href="tel:03161621030">0316 1621030</a></p>
     </div>
-  </footer>
+    <div class="formbox reveal">
+      <label>Your name<input id="fName" type="text" autocomplete="name" placeholder="Full name"></label>
+      <label>Phone number<input id="fPhone" type="tel" autocomplete="tel" placeholder="03XX XXXXXXX"></label>
+      <label>Treatment<select id="fService"><option>General check-up</option><option>Scaling and polishing</option><option>Filling or root canal</option><option>Braces or aligners</option><option>Teeth whitening</option><option>Crown, bridge or implant</option><option>Children's dentistry</option><option>Gum care</option><option>Toothache or emergency</option><option>Other</option></select></label>
+      <label>Preferred day<input id="fDay" type="date"></label>
+      <p class="err" id="formErr" role="alert"></p>
+      <button class="btn magnet" id="sendBtn" type="button">Send on WhatsApp</button>
+    </div>
+  </div>
+</section>
 
-  <a class="whatsapp-float" href="https://wa.me/923161621030?text=Assalam-o-Alaikum%2C%20I%20want%20to%20enquire%20about%20Khawaja%20Dental%20Clinic." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-    <span>W</span>
-  </a>
+<section class="section" id="contact">
+  <h2 class="reveal">Find the clinic</h2>
+  <div class="contact">
+    <div class="info reveal">
+      <h3>Khawaja Dental Clinic</h3>
+      <p>Plot #1489, Block 2, Azizabad Main Rd,<br>FB Area Block 2, Gulberg Town,<br>Karachi 75950, Pakistan</p>
+      <p><a href="tel:03161621030" class="phone">0316 1621030</a></p>
+      <p class="muted">Please call to confirm clinic timings before you visit.</p>
+      <div class="actions"><a class="btn magnet" href="https://maps.app.goo.gl/zzSvxyBUMfJAt5CX6" target="_blank" rel="noopener">Get directions</a><a class="btn btn-ghost dark magnet" href="https://wa.me/923161621030" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+    <div class="map reveal"><iframe title="Khawaja Dental Clinic on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Plot+1489+Block+2+Azizabad+Main+Rd+FB+Area+Gulberg+Town+Karachi&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
 
-  <button class="back-top" id="backToTop" aria-label="Back to top">↑</button>
+<footer>
+  <div class="foot">
+    <div><b>Khawaja Dental Clinic</b><p>Careful, friendly dentistry in Gulberg Town, Karachi.</p></div>
+    <div><b>Explore</b><a href="#services">Treatments</a><a href="#why">Why us</a><a href="#faq">FAQ</a><a href="#book">Book</a></div>
+    <div><b>Contact</b><a href="tel:03161621030">0316 1621030</a><a href="https://maps.app.goo.gl/zzSvxyBUMfJAt5CX6" target="_blank" rel="noopener">Google Maps</a></div>
+  </div>
+  <p class="copy">&copy; <span id="yr"></span> Khawaja Dental Clinic. All rights reserved.</p>
+</footer>
+
+<div class="float">
+  <button class="fab top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <a href="https://wa.me/923161621030" target="_blank" rel="noopener" class="fab wa" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path fill="#fff" d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5 13.600c-.2.600-1.200 1.200-1.700 1.200-.5.100-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800 0-1.300.7-1.900.9-2.200.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.400 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.300z"/></svg></a>
+  <a href="tel:03161621030" class="fab call" aria-label="Call the clinic"><svg viewBox="0 0 24 24"><path fill="#fff" d="M6.600 10.800a15 15 0 006.600 6.600l2.200-2.200a1 1 0 011-.25 11 11 0 003.500.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.500a1 1 0 011 1c0 1.200.2 2.400.56 3.500a1 1 0 01-.25 1z"/></svg></a>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
 </body>
 </html>
